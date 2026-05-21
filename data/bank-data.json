@@ -1,0 +1,92 @@
+[
+  {
+    "name": "SBI",
+    "slug": "sbi-personal-loan-emi-calculator",
+    "defaultRate": 11.5,
+    "maxTenure": 7,
+    "type": "Personal Loan",
+    "title": "SBI Personal Loan EMI Calculator 2026",
+    "description": "Calculate SBI personal loan EMI instantly with current rates."
+  },
+  {
+    "name": "HDFC Bank",
+    "slug": "hdfc-personal-loan-emi-calculator",
+    "defaultRate": 10.75,
+    "maxTenure": 6,
+    "type": "Personal Loan",
+    "title": "HDFC Personal Loan EMI Calculator",
+    "description": "HDFC Bank personal loan EMI calculator with amortization."
+  },
+  {
+    "name": "Bajaj Finserv",
+    "slug": "bajaj-finserv-personal-loan-calculator",
+    "defaultRate": 12.0,
+    "maxTenure": 7,
+    "type": "Personal Loan",
+    "title": "Bajaj Finserv Personal Loan Calculator",
+    "description": "Instant Bajaj Finserv EMI calculator."
+  },
+  {
+    "name": "ICICI Bank",
+    "slug": "icici-bank-personal-loan-emi-calculator",
+    "defaultRate": 10.9,
+    "maxTenure": 6,
+    "type": "Personal Loan",
+    "title": "ICICI Bank Personal Loan EMI Calculator",
+    "description": "Calculate ICICI personal loan EMI."
+  },
+  {
+    "name": "Axis Bank",
+    "slug": "axis-bank-personal-loan-emi-calculator",
+    "defaultRate": 11.25,
+    "maxTenure": 5,
+    "type": "Personal Loan",
+    "title": "Axis Bank Personal Loan EMI Calculator",
+    "description": "Axis Bank EMI calculator."
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "slug": "kotak-mahindra-bank-personal-loan-calculator",
+    "defaultRate": 10.99,
+    "maxTenure": 5,
+    "type": "Personal Loan",
+    "title": "Kotak Personal Loan Calculator",
+    "description": "Kotak Mahindra EMI."
+  },
+  {
+    "name": "IDFC First Bank",
+    "slug": "idfc-first-bank-personal-loan-emi-calculator",
+    "defaultRate": 11.0,
+    "maxTenure": 5,
+    "type": "Personal Loan",
+    "title": "IDFC First Bank Personal Loan EMI Calculator",
+    "description": "IDFC EMI."
+  },
+  {
+    "name": "Tata Capital",
+    "slug": "tata-capital-personal-loan-emi-calculator",
+    "defaultRate": 11.75,
+    "maxTenure": 6,
+    "type": "Personal Loan",
+    "title": "Tata Capital Personal Loan EMI Calculator",
+    "description": "Tata Capital EMI."
+  },
+  {
+    "name": "IndusInd Bank",
+    "slug": "indusind-bank-personal-loan-emi-calculator",
+    "defaultRate": 11.4,
+    "maxTenure": 5,
+    "type": "Personal Loan",
+    "title": "IndusInd Bank Personal Loan EMI Calculator",
+    "description": "IndusInd EMI."
+  },
+  {
+    "name": "Muthoot Finance",
+    "slug": "muthoot-finance-personal-loan-emi-calculator",
+    "defaultRate": 14.5,
+    "maxTenure": 4,
+    "type": "Personal Loan",
+    "title": "Muthoot Finance Personal Loan EMI Calculator",
+    "description": "Muthoot EMI."
+  }
+]
